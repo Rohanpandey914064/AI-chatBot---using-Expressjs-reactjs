@@ -57,7 +57,3 @@ npm run dev
 - The backend expects a valid Google Generative AI `KEY` in `Backend/.env`.
 - If `nodemon` is not installed globally the `start` script may fail; use `node index.js` or install nodemon as a dev dependency.
 
-If you want, I can also:
-- add a `.env.example` file
-- add a root-level `package.json` to run both services with one command
-- commit these changes
