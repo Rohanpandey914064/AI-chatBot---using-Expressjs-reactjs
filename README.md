@@ -53,7 +53,3 @@ npm run dev
 - Frontend entry: [Frontend/src/main.jsx](Frontend/src/main.jsx#L1)
 - Frontend package config: [Frontend/package.json](Frontend/package.json#L1)
 
-**Notes**
-- The backend expects a valid Google Generative AI `KEY` in `Backend/.env`.
-- If `nodemon` is not installed globally the `start` script may fail; use `node index.js` or install nodemon as a dev dependency.
-
