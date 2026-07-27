@@ -1,11 +1,8 @@
 # AI chatBot
-
 A small full-stack demo: a Node backend using Google's Generative AI library and a Vite + React frontend.
-
 **Project structure**
 - **Backend**: server and API endpoints — [Backend/index.js](Backend/index.js#L1)
 - **Frontend**: React app (Vite) — [Frontend/src/main.jsx](Frontend/src/main.jsx#L1)
-
 **Prerequisites**
 - Node.js (v16+ recommended)
 - npm or yarn
