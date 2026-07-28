@@ -43,10 +43,3 @@ npm run dev
 ```
 
 - The frontend is configured with Vite. Build for production with `npm run build` and preview with `npm run preview`.
-
-**Useful files**
-- Server entry: [Backend/index.js](Backend/index.js#L1)
-- Backend package config: [Backend/package.json](Backend/package.json#L1)
-- Frontend entry: [Frontend/src/main.jsx](Frontend/src/main.jsx#L1)
-- Frontend package config: [Frontend/package.json](Frontend/package.json#L1)
-
