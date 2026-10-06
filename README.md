@@ -42,4 +42,4 @@ npm install
 npm run dev
 ```
 
-- The frontend is configured with Vite. Build for production with `npm run build` and preview with `npm run preview`.
+- The frontend is configured with Vite. Build for production with `npm run build` and preview with `npm run preview`
